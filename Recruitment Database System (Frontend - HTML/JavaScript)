@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recruitment Database System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <h1>Recruitment Database</h1>
+      <button id="addCandidateBtn">Add Candidate</button>
+    </header>
+    <div id="candidatesList"></div>
+
+    <div id="addCandidateForm" style="display: none;">
+      <h2>Add New Candidate</h2>
+      <form id="candidateForm">
+        <input type="text" name="name" placeholder="Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="text" name="skills" placeholder="Skills (comma separated)" required />
+        <input type="text" name="experience" placeholder="Experience (years)" required />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
